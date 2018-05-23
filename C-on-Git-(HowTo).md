@@ -21,4 +21,4 @@ ___
 13. `git remote -v`
 14. `git push origin master`
 
-Be careful. Don't just copy commands. Change `MY_NAME` to your alias on github, chenge `my_c_project` to your project name.
+Be careful. Don't just copy commands. Change `MY_NAME` to your alias on github, change `my_c_project` to your project name.
