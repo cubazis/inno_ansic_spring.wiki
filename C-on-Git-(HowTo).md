@@ -3,7 +3,7 @@
 ___
 
 Let's imagine that your repository has URL like that
-`https://github.com/cubazis/my_c_project/`
+`https://github.com/MY_NAME/my_c_project/`
 ___
 3. Create a new file named  README.md and add first string "# My " in it
 ```
@@ -16,7 +16,9 @@ ___
 8. Check by `git status` (.idea has to be removed from untracked)
 9. `git add .`
 10. `git commit -m "Lost commit"`
-11. `git remote add origin git@github.com:cubazis/my_c_project.git`
-12. `git remote set-url origin git@github.com:cubazis/my_c_project.git`
+11. `git remote add origin git@github.com:MY_NAME/my_c_project.git`
+12. `git remote set-url origin git@github.com:MY_NAME/my_c_project.git`
 13. `git remote -v`
 14. `git push origin master`
+
+Be careful. Don't just copy commands. Change `MY_NAME` to your alias on github, chenge `my_c_project` to your project name.
