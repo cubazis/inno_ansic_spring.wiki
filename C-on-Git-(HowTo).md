@@ -17,6 +17,6 @@ ___
 9. `git add .`
 10. `git commit -m "Lost commit"`
 11. `git remote add origin git@github.com:cubazis/my_c_project.git`
-12. `git remote set-url origin git@github.com:cubazis/my_c_project.git
+12. `git remote set-url origin git@github.com:cubazis/my_c_project.git`
 13. `git remote -v`
 14. `git push origin master`
