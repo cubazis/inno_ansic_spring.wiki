@@ -1,1 +1,1 @@
-![GitHub](https://github.com/cubazis/inno_ansic_spring/blob/master/imgs/github.png)
+![GitHub](https://github.com/cubazis/inno_ansic_spring/blob/master/imgs/github.jpeg)
